@@ -1,0 +1,2 @@
+# Portable Snappy implementation
+Vendored csnappy from https://github.com/zeevt/csnappy (CSNAPPY_VERSION 5), fetched 20 November 2026. BSD-3-Clause notices remain in each C/internal header. QSwift pins little-endian handling for its supported targets and uses compiler memory builtins in freestanding WASM. Compile csnappy_compress.c and csnappy_decompress.c as C. Include all four headers alongside them. This encoder produces valid Snappy but not identical output to official Snappy 1.2.1/1.2.2; benchmark comparisons must name the implementation. No system library is required.
