@@ -1,4 +1,4 @@
-# QSwift — Four Modes, One Decoder
+# QSwift - Four Modes, One Decoder
 
 MIT-licensed core compression package from Qytte: **QLz, Flash, Turbo (default), Maximus**. Each file restores through the same `-d` command. All outputs are lossless; format is detected from bytes, not extension.
 
