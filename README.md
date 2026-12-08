@@ -92,7 +92,7 @@ Throughput below is **MiB of original input per second** (1 MiB = 1,048,576 byte
 
 ### Positive size comparisons
 
-| Comparison — smaller complete output | Reference | Silesia | ClickBench |
+| Comparison - smaller complete output | Reference | Silesia | ClickBench |
 | --- | --- | --- | --- |
 | QSwift Maximus vs Zstandard 19 | 11.65% | 1.42% | 0.79% |
 | QSwift Turbo vs Zstandard 3 | 12.81% | 0.09% | 0.00% |
